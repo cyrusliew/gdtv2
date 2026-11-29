@@ -20,6 +20,11 @@
       "id": "Felix-2",
       "src": "https://media.hanrusplus.com/FELIX-HAPPY-SERIES-2.0_TV_H.jpg",
       "duration": 15
+    },
+    {
+      "id": "felix-vibe",
+      "src": "https://gdtv2-media-api.cyrusliew02.workers.dev/r2/Felix.mp4",
+      "duration": 16
     }
   ]
 }
