@@ -25,6 +25,11 @@
       "id": "felix-vibe",
       "src": "https://gdtv2-media-api.cyrusliew02.workers.dev/r2/Felix.mp4",
       "duration": 16
+    },
+    {
+      "id": "eureka",
+      "src": "https://gdtv2-media-api.cyrusliew02.workers.dev/r2/200426-GC-EUREKA-Digital_TV_H.jpg",
+      "duration": 15
     }
   ]
 }
