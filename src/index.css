@@ -5,6 +5,11 @@
 /* Chromium 79 does not support CSS :where(), causing it to drop Tailwind
    preflight's button/input and [hidden] reset rules. Re-apply using standard selectors. */
 @layer base {
+  html,
+  body {
+    background-color: #000000;
+  }
+
   button,
   input[type='button'],
   input[type='reset'],
