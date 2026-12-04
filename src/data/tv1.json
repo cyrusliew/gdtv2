@@ -30,6 +30,11 @@
       "id": "Amber",
       "src": "https://gdtv2-media-api.cyrusliew02.workers.dev/r2/%5BUpdate%5D-20261126-_TV_Amber_Brew_Horizontal.jpg",
       "duration": 15
+    },
+    {
+      "id": "Amber-merch",
+      "src": "https://gdtv2-media-api.cyrusliew02.workers.dev/r2/Amber-Merchandise-Horizontal.png",
+      "duration": 15
     }
   ]
 }
